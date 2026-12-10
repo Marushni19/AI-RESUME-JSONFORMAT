@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b49">
+  <meta name="description" content="Resume of Marushni Ganesh, Computer Science student.">
+  <title>Marushni Ganesh | Resume</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <nav class="toolbar" aria-label="Resume actions">
+    <span class="toolbar-label">Resume preview</span>
+    <div class="toolbar-actions">
+      <button class="button button-quiet" id="print-button" type="button">Print</button>
+      <button class="button button-primary" id="download-button" type="button">Save as PDF</button>
+    </div>
+  </nav>
+  <main class="page-shell">
+    <article class="resume" id="resume" aria-label="Resume">
+      <div id="resume-content" aria-live="polite">
+        <div class="loading"><span class="loading-dot"></span>Loading resume…</div>
+      </div>
+    </article>
+  </main>
+  <noscript>
+    <p class="error-message">Please enable JavaScript to view this resume.</p>
+  </noscript>
+</body>
+
+</html>
